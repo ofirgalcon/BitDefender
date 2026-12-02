@@ -1,0 +1,21 @@
+type: button
+widget_id: bitdefender-installation_paths-button-widget
+api_url: /module/bitdefender/get_list/installation_paths_valid
+i18n_title: bitdefender.widget.installation_paths_title
+icon: fa-folder
+listing_link: /show/listing/bitdefender/bitdefender
+i18n_tooltip: bitdefender.widget.installation_paths_tooltip
+buttons:
+  - label: "No"
+    i18n_label: no
+    class: btn-danger
+    search_component: installation_paths_invalid
+  - label: "Yes"
+    i18n_label: yes
+    class: btn-success
+    search_component: installation_paths_valid
+  - label: "Unknown"
+    i18n_label: unknown
+    class: btn-default
+    hide_when_zero: true
+    search_component: installation_paths_unknown

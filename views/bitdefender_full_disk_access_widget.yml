@@ -1,0 +1,21 @@
+type: button
+widget_id: bitdefender-full_disk_access-button-widget
+api_url: /module/bitdefender/get_list/full_disk_access_granted
+i18n_title: bitdefender.widget.full_disk_access_title
+icon: fa-hdd-o
+listing_link: /show/listing/bitdefender/bitdefender
+i18n_tooltip: bitdefender.widget.full_disk_access_tooltip
+buttons:
+  - label: "No"
+    i18n_label: no
+    class: btn-danger
+    search_component: full_disk_access_granted_no
+  - label: "Yes"
+    i18n_label: yes
+    class: btn-success
+    search_component: full_disk_access_granted_yes
+  - label: "Unknown"
+    i18n_label: unknown
+    class: btn-default
+    hide_when_zero: true
+    search_component: full_disk_access_granted_unknown

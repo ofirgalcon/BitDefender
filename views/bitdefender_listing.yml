@@ -1,5 +1,7 @@
 i18n_title: bitdefender.listing.title
-not_null_column: product_version
+# Match widget get_list: installed means non-empty product_version (not merely NOT NULL)
+not_blank_column: product_version
+js_link: module/bitdefender/js/bitdefender
 table:
     -   column: machine.computer_name
         i18n_header: listing.computername
@@ -7,15 +9,68 @@ table:
         tab_link: bitdefender
     -   column: reportdata.serial_number
         i18n_header: serial
+    -   column: reportdata.long_username
+        i18n_header: username
     -   column: bitdefender.av_enabled
         i18n_header: bitdefender.column.av_enabled
-        formatter: binaryYesNo
+        formatter: formatBitdefenderAVEnabled
+        filter: av_enabled_filter
+    -   column: bitdefender.process_running
+        i18n_header: bitdefender.column.process_running
+        formatter: formatBitdefenderProcessRunning
+        filter: process_running_filter
+    -   column: bitdefender.launch_daemon_status
+        i18n_header: bitdefender.column.launch_daemon_status
+        formatter: formatBitdefenderLaunchDaemon
+        filter: launch_daemon_filter
+    -   column: bitdefender.network_extension_present
+        i18n_header: bitdefender.column.network_extension_present
+        formatter: formatBitdefenderNetworkExtensionPresent
+        filter: network_extension_present_filter
+    -   column: bitdefender.network_extension_activated
+        i18n_header: bitdefender.column.network_extension_activated
+        formatter: formatBitdefenderNetworkExtensionActivated
+        filter: network_extension_activated_filter
+    -   column: bitdefender.global_status
+        i18n_header: bitdefender.column.global_status
+        formatter: formatBitdefenderGlobalStatus
+        filter: global_status_filter
     -   column: bitdefender.product_version
         i18n_header: bitdefender.column.product_version
     -   column: bitdefender.av_signature_version
         i18n_header: bitdefender.column.av_signature_version
+    -   column: bitdefender.error_num
+        i18n_header: bitdefender.column.error_num
+        formatter: formatBitdefenderErrorNum
+        filter: error_num_filter
+    -   column: bitdefender.full_disk_access_granted
+        i18n_header: bitdefender.column.full_disk_access_granted
+        formatter: formatBitdefenderFullDiskAccess
+        filter: full_disk_access_filter
+    -   column: bitdefender.ssl_certificate_valid
+        i18n_header: bitdefender.column.ssl_certificate_valid
+        formatter: formatBitdefenderSSLCertificate
+        filter: ssl_certificate_filter
+    -   column: bitdefender.traffic_proxy_configured
+        i18n_header: bitdefender.column.traffic_proxy_configured
+        formatter: formatBitdefenderTrafficProxy
+        filter: traffic_proxy_filter
+    -   column: bitdefender.installation_paths_valid
+        i18n_header: bitdefender.column.installation_paths_valid
+        formatter: formatBitdefenderInstallationPaths
+        filter: installation_paths_filter
+    -   column: bitdefender.macos_version_compatible
+        i18n_header: bitdefender.column.macos_version_compatible
+        formatter: formatBitdefenderMacOSVersion
+        filter: macos_version_filter
+    -   column: bitdefender.system_extension_approved
+        i18n_header: bitdefender.column.system_extension_approved
+        formatter: formatBitdefenderSystemExtension
+        filter: system_extension_filter
     -   column: bitdefender.last_update
         i18n_header: bitdefender.column.last_update
         formatter: timestampToMoment
-    -   column: bitdefender.error_num
-        i18n_header: bitdefender.column.error_num
+        filter: last_update_filter
+    -   column: reportdata.timestamp
+        i18n_header: listing.checkin
+        formatter: timestampToMoment

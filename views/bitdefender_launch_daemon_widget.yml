@@ -1,0 +1,21 @@
+type: button
+widget_id: bitdefender-launch_daemon-button-widget
+api_url: /module/bitdefender/get_list/launch_daemon_status
+i18n_title: bitdefender.widget.launch_daemon_title
+icon: fa-rocket
+listing_link: /show/listing/bitdefender/bitdefender
+i18n_tooltip: bitdefender.widget.launch_daemon_tooltip
+buttons:
+  - label: "No"
+    i18n_label: no
+    class: btn-danger
+    search_component: launch_daemon_status_no
+  - label: "Yes"
+    i18n_label: yes
+    class: btn-success
+    search_component: launch_daemon_status_yes
+  - label: "Unknown"
+    i18n_label: unknown
+    class: btn-default
+    hide_when_zero: true
+    search_component: launch_daemon_status_unknown

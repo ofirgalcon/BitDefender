@@ -1,5 +1,6 @@
 {
-    "name": "munkireport/bitdefender",
-    "description": "Module for munkireport.",
-    "license": "MIT"
+    "name": "ofirgalcon/bitdefender",
+    "description": "Bitdefender Endpoint Security module for MunkiReport.",
+    "license": "MIT",
+    "homepage": "https://github.com/ofirgalcon/bitdefender"
 }

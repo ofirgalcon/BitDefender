@@ -1,23 +1,75 @@
 {
+    "title": "Bitdefender",
+    "widget": {
+        "title": "Bitdefender",
+        "av_enabled_title": "AV Enabled",
+        "av_enabled_tooltip": "Off means real-time protection is disabled on that Mac.",
+        "product_version_title": "Product Version",
+        "product_version_tooltip": "Compare fleet builds to spot Macs left on older releases.",
+        "av_signature_version_title": "AV Signature Version",
+        "av_signature_version_tooltip": "Older signatures mean threat definitions are out of date.",
+        "service_running_title": "Service Running",
+        "service_running_tooltip": "Stopped means the Bitdefender process is not running now.",
+        "errors_title": "Errors",
+        "errors_tooltip": "Macs that reported install or configuration error codes.",
+        "network_extension_title": "Network Extension",
+        "network_extension_tooltip": "Present and Activated are both required for traffic filtering.",
+        "global_status_title": "Global Status",
+        "global_status_tooltip": "OK only when every compliance check passes and error count is zero.",
+        "launch_daemon_title": "Launch Daemon",
+        "launch_daemon_tooltip": "Whether a Bitdefender launch daemon is loaded in launchctl.",
+        "full_disk_access_title": "Full Disk Access",
+        "full_disk_access_tooltip": "Without FDA, Bitdefender cannot scan all user files.",
+        "ssl_certificate_title": "SSL Certificate",
+        "ssl_certificate_tooltip": "Invalid certs break HTTPS scanning and traffic decryption.",
+        "traffic_proxy_title": "Traffic Proxy",
+        "traffic_proxy_tooltip": "Whether Bitdefender's proxy for inspecting traffic is set up.",
+        "installation_paths_title": "Installation Paths",
+        "installation_paths_tooltip": "Flags installs where expected app paths are missing or wrong.",
+        "macos_version_title": "macOS Version",
+        "macos_version_tooltip": "Unsupported macOS builds are outside this Bitdefender release.",
+        "system_extension_title": "System Extension",
+        "system_extension_tooltip": "Needs user or MDM approval before Endpoint Security can load."
+    },
     "column": {
         "av_enabled": "AV Enabled",
         "product_version": "Product Version",
         "av_signature_version": "AV Signature Version",
         "last_update": "Last Update",
-        "error_num": "Error"
+        "error_num": "Errors",
+        "process_running": "Service Running",
+        "installed_version": "Installed Version",
+        "launch_daemon_status": "Launch Daemon Status",
+        "network_extension_present": "Network Extension Present",
+        "network_extension_activated": "Network Extension Activated",
+        "full_disk_access_granted": "Full Disk Access",
+        "ssl_certificate_valid": "SSL Certificate Valid",
+        "traffic_proxy_configured": "Traffic Proxy Configured",
+        "installation_paths_valid": "Installation Paths Valid",
+        "macos_version_compatible": "macOS Version Compatible",
+        "system_extension_approved": "System Extension Approved",
+        "global_status": "Global Status"
     },
     "listing": {
-        "title": "BitDefender"
+        "title": "Bitdefender"
     },
     "report": {
-        "title": "BitDefender"
+        "title": "Bitdefender Report"
     },
-    "title": "BitDefender",
-    "widget": {
-        "av_enabled_title": "AV Enabled",
-        "product_version_title": "Product Version",
-        "av_signature_version_title": "AV Signature Version",
-        "last_update_title": "Last Update",
-        "error_num_title": "Error"
-    }
+    "yes": "Yes",
+    "no": "No",
+    "unknown": "Unknown",
+
+    "global_status_ok": "OK",
+    "global_status_issue": "Issue",
+    "not_installed": "Not Installed",
+    "network_extension_activated_short": "Activated",
+    "network_extension_present_short": "Present",
+    "network_extension_absent_short": "Absent",
+    "running": "Running",
+    "stopped": "Stopped",
+    "errors": "Errors",
+    "no_errors": "No Errors",
+    "on": "On",
+    "off": "Off"
 }

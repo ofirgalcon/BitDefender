@@ -1,0 +1,21 @@
+type: button
+widget_id: bitdefender-traffic_proxy-button-widget
+api_url: /module/bitdefender/get_list/traffic_proxy_configured
+i18n_title: bitdefender.widget.traffic_proxy_title
+icon: fa-exchange
+listing_link: /show/listing/bitdefender/bitdefender
+i18n_tooltip: bitdefender.widget.traffic_proxy_tooltip
+buttons:
+  - label: "No"
+    i18n_label: no
+    class: btn-danger
+    search_component: traffic_proxy_configured_no
+  - label: "Yes"
+    i18n_label: yes
+    class: btn-success
+    search_component: traffic_proxy_configured_yes
+  - label: "Unknown"
+    i18n_label: unknown
+    class: btn-default
+    hide_when_zero: true
+    search_component: traffic_proxy_configured_unknown

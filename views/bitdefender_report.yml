@@ -1,4 +1,17 @@
 row1:
+    bitdefender_global_status: {  }
     bitdefender_av_enabled: {  }
+    bitdefender_service_running: {  }
+    bitdefender_launch_daemon: {  }
+    bitdefender_errors: {  }
+    bitdefender_network_extension: {  }
+    bitdefender_system_extension: {  }
+row2:
+    bitdefender_full_disk_access: {  }
+    bitdefender_ssl_certificate: {  }
+    bitdefender_traffic_proxy: {  }
+    bitdefender_installation_paths: {  }
+    bitdefender_macos_version: {  }
+row3:
     bitdefender_product_version: {  }
     bitdefender_av_signature_version: {  }

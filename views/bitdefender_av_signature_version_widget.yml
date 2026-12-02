@@ -1,8 +1,13 @@
-type: scrollbox
-widget_id: bitdefender-av_signature_version-scrollbox-widget
+type: bargraph
+widget_id: bitdefender-av_signature_version-bargraph-widget
 api_url: /module/bitdefender/get_list/av_signature_version
 i18n_title: bitdefender.widget.av_signature_version_title
 icon: fa-shield
+i18n_tooltip: bitdefender.widget.av_signature_version_tooltip
 listing_link: /show/listing/bitdefender/bitdefender
+label_modifier: mr.integerToVersion(label)
+search_component: e.data.label
+quote_search: true
 search_key: label
 badge: count
+margin: {left: 60}

@@ -1,7 +1,10 @@
+icon: mr-bitdefender-icon
+icon_mask: /local/bitdefender_logo_sq.svg
 client_tabs:
     bitdefender:
         view: bitdefender_tab
         i18n: bitdefender.title
+        badge: bitdefender-cnt
 listings:
     bitdefender:
         view: bitdefender_listing
@@ -17,3 +20,26 @@ widgets:
         view: bitdefender_product_version_widget
     bitdefender_av_signature_version:
         view: bitdefender_av_signature_version_widget
+    bitdefender_service_running:
+        view: bitdefender_service_running_widget
+    bitdefender_launch_daemon:
+        view: bitdefender_launch_daemon_widget
+    bitdefender_errors:
+        view: bitdefender_errors_widget
+    bitdefender_network_extension:
+        view: bitdefender_network_extension_widget
+    bitdefender_global_status:
+        view: bitdefender_global_status_widget
+    bitdefender_full_disk_access:
+        view: bitdefender_full_disk_access_widget
+    bitdefender_ssl_certificate:
+        view: bitdefender_ssl_certificate_widget
+    bitdefender_traffic_proxy:
+        view: bitdefender_traffic_proxy_widget
+    bitdefender_installation_paths:
+        view: bitdefender_installation_paths_widget
+    bitdefender_macos_version:
+        view: bitdefender_macos_version_widget
+    bitdefender_system_extension:
+        view: bitdefender_system_extension_widget
+

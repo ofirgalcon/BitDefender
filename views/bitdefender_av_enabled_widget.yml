@@ -4,10 +4,18 @@ api_url: /module/bitdefender/get_list/av_enabled
 i18n_title: bitdefender.widget.av_enabled_title
 icon: fa-check-circle
 listing_link: /show/listing/bitdefender/bitdefender
+i18n_tooltip: bitdefender.widget.av_enabled_tooltip
 buttons:
-  - label: "0"
+  - label: "No"
     i18n_label: off
     class: btn-danger
-  - label: "1"
+    search_component: av_enabled_no
+  - label: "Yes"
     i18n_label: on
     class: btn-success
+    search_component: av_enabled_yes
+  - label: "Unknown"
+    i18n_label: unknown
+    class: btn-default
+    hide_when_zero: true
+    search_component: av_enabled_unknown

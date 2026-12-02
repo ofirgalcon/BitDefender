@@ -1,8 +1,13 @@
-type: scrollbox
-widget_id: bitdefender-product_version-scrollbox-widget
+type: bargraph
+widget_id: bitdefender-product_version-bargraph-widget
 api_url: /module/bitdefender/get_list/product_version
 i18n_title: bitdefender.widget.product_version_title
 icon: fa-sitemap
+i18n_tooltip: bitdefender.widget.product_version_tooltip
 listing_link: /show/listing/bitdefender/bitdefender
+label_modifier: mr.integerToVersion(label)
+search_component: e.data.label
+quote_search: true
 search_key: label
 badge: count
+margin: {left: 90}

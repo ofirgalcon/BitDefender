@@ -1,0 +1,25 @@
+type: button
+widget_id: bitdefender-network_extension-button-widget
+api_url: /module/bitdefender/get_list/network_extension
+i18n_title: bitdefender.widget.network_extension_title
+icon: fa-globe
+listing_link: /show/listing/bitdefender/bitdefender
+i18n_tooltip: bitdefender.widget.network_extension_tooltip
+buttons:
+  - label: "absent"
+    i18n_label: bitdefender.network_extension_absent_short
+    class: btn-danger
+    search_component: network_extension_absent
+  - label: "present"
+    i18n_label: bitdefender.network_extension_present_short
+    class: btn-warning
+    search_component: network_extension_present
+  - label: "activated"
+    i18n_label: bitdefender.network_extension_activated_short
+    class: btn-success
+    search_component: network_extension_activated
+  - label: "unknown"
+    i18n_label: unknown
+    class: btn-default
+    hide_when_zero: true
+    search_component: network_extension_present_unknown
