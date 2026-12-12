@@ -2,5 +2,6 @@
     "name": "ofirgalcon/bitdefender",
     "description": "Bitdefender Endpoint Security module for MunkiReport.",
     "license": "MIT",
+    "version": "2.0.1",
     "homepage": "https://github.com/ofirgalcon/bitdefender"
 }

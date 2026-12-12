@@ -31,7 +31,7 @@ defaults write /Library/Preferences/MunkiReport Bitdefender "YOUR_API_KEY_HERE"
 
 #### Method 2: Legacy BitDefender Configuration (Backward Compatible)
 ```bash
-defaults write /Library/Preferences/com.github.munkireport.bitdefender.plist APIKey "YOUR_API_KEY_HERE"
+defaults write /Library/Preferences/com.galcon.bitdefender.plist YOUR_API_KEY "YOUR_API_KEY_HERE"
 ```
 
 **Note**: The module automatically tries the MunkiReport plist first, then falls back to the legacy method for backward compatibility.
@@ -44,7 +44,7 @@ The client uploads System keychain cert **subject** / **issuer** plus whether ea
 
 ```bash
 # Optional .env — comma-separated (replaces the config.php default string)
-BITDEFENDER_SSL_CERT_PATTERNS=bitdefender,epsecurity,example-corp
+BITDEFENDER_SSL_CERT_PATTERNS=bitdefender,epsecurity,galcon
 ```
 
 **Optional YAML** (merged with the above) at `local/module_configs/bitdefender_ssl_cert_patterns.yml`, or override the path:
@@ -55,7 +55,7 @@ BITDEFENDER_SSL_CERT_PATTERNS_PATH=/path/to/bitdefender_ssl_cert_patterns.yml
 
 ```yaml
 patterns:
-  - example-corp
+  - galcon
 ```
 
 Older clients that only send `ssl_certificate_valid` (no `ssl_certificates`) keep the client-computed boolean.

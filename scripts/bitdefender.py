@@ -379,7 +379,7 @@ def get_api_key():
 
     try:
         result = subprocess.run(
-            ['/usr/bin/defaults', 'read', '/Library/Preferences/com.github.munkireport.bitdefender.plist', 'APIKey'],
+            ['/usr/bin/defaults', 'read', '/Library/Preferences/com.galcon.bitdefender.plist', 'YOUR_API_KEY'],
             capture_output=True,
             text=True,
             timeout=15,
