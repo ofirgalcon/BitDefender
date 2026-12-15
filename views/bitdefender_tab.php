@@ -9,7 +9,13 @@
         <i class="btn btn-default tab-btn fa fa-bar-chart-o"></i>
     </a>
 </div>
-<h2><?= module_icon_html('mr-bitdefender-icon', '/local/bitdefender_logo_sq.svg') ?> <span data-i18n="bitdefender.title"></span></h2>
+<h2><?php
+$bitdefender_mask = '/local/bitdefender_logo_sq.svg';
+$bitdefender_svg = (defined('PUBLIC_ROOT') ? PUBLIC_ROOT : '') . ltrim($bitdefender_mask, '/');
+if (function_exists('module_icon_html') && $bitdefender_svg !== '' && is_readable($bitdefender_svg)) {
+    echo module_icon_html('mr-bitdefender-icon', $bitdefender_mask) . ' ';
+}
+?><span data-i18n="bitdefender.title"></span></h2>
 <div id="bitdefender-msg" data-i18n="listing.loading" class="col-lg-12 text-center"></div>
 
 <table id="bitdefender-tab-table" style="max-width:475px;"><tbody></tbody></table>
